@@ -10,7 +10,7 @@
 
 This provides zipped YAML files of the Open English Wordnet in **YAML** format.
 
-Download [oewn-2026.yaml.zip](https://x-englishwordnet.github.io/yaml/oewn-2026.yaml.zip).
+Download [oewn-2026.yaml.zip](https://x-englishwordnet.github.io/yaml/oewn-base-2026.yaml.zip).
 
 Download [oewn-plus-2026.yaml.zip](https://x-englishwordnet.github.io/yaml/oewn-plus-2026.yaml.zip).
 
